@@ -1,4 +1,6 @@
-## Hi there 👋
+## 👋 Hi, I’m Yi Ding
+## I am currently a student at Dalian University of Technology
+## Email: [yding011110@mail.dlut.edu.cn]
 
 <!--
 **347770190/347770190** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
